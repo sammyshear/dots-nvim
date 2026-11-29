@@ -26,6 +26,7 @@ local parsers = {
   "templ",
   "nix",
   "python",
+  "r",
   "rust",
 }
 
